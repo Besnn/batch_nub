@@ -1,6 +1,19 @@
 import argparse
-import os
 from pathlib import Path
+
+"""
+Batch Nub: A tool for batch image processing with exposure and contrast adjustments.
+(Originally to convert silly nub images to softer ones for the eyes at night time)
+
+Usage:
+    batch_nub.py [options] input_directory output_directory
+
+Options:
+    -e, --exposure-factor <factor>  Exposure factor (default: 1.0)
+    -c, --contrast-factor <factor>  Contrast factor (default: 1.0)
+    -r, --recursive                 Process subdirectories recursively
+    -h, --help                      Show this help message and exit
+"""
 
 from PIL import Image, ImageEnhance
 
